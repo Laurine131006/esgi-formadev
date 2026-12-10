@@ -1,0 +1,14 @@
+/* Page panier : mise en page uniquement (couleurs et polices viennent de tokens.css / styles.css). */
+.page { padding-block: 3rem 4rem; }
+.page .section__head { margin-bottom: 2rem; }
+
+.cart { display: grid; gap: 2rem; grid-template-columns: 1fr 20rem; align-items: start; }
+.cart__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; }
+.cart__item { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; padding: 1.25rem; border: 1px solid currentColor; border-radius: .75rem; }
+.cart__item h2 { font-size: 1.1rem; margin: 0 0 .25rem; }
+.cart__item p { margin: 0; }
+.cart__price { font-weight: 700; }
+.cart__summary { padding: 1.5rem; border: 1px solid currentColor; border-radius: .75rem; display: grid; gap: 1rem; }
+.cart__total { display: flex; justify-content: space-between; font-size: 1.25rem; font-weight: 700; margin: 0; }
+
+@media (max-width: 760px) { .cart { grid-template-columns: 1fr; } }
