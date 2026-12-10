@@ -1,0 +1,11 @@
+/* Page connexion : mise en page uniquement. */
+.page { padding-block: 3rem 4rem; }
+.page .section__head { margin-bottom: 2rem; }
+
+.form { display: grid; gap: 1.25rem; max-width: 34rem; }
+.field { display: grid; gap: .4rem; }
+.field label { font-weight: 600; }
+.field textarea.input { min-height: 9rem; resize: vertical; font: inherit; }
+.field__error { margin: 0; min-height: 1.25em; font-size: .9rem; }
+.field .input[aria-invalid="true"] { border-color: currentColor; outline: 2px solid currentColor; }
+.form__aside { margin: 0; font-size: .95rem; }
