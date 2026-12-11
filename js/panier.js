@@ -3,7 +3,7 @@
 //  - CLE_PANIER : clé localStorage utilisée quand on ajoute une formation au panier
 //  - le catalogue (variable de data.js) et ses champs : id, titre, prix
 (function () {
-  "use strict";
+  "use strict"; 
 
   var CLE_PANIER = "formadev-panier"; // liste d'identifiants de formations
   // Nom du tableau dans data.js : on essaie les noms courants, adapte si besoin.
