@@ -3,10 +3,15 @@
 //  - CLE_PANIER : clé localStorage utilisée quand on ajoute une formation au panier
 //  - le catalogue (variable de data.js) et ses champs : id, titre, prix
 (function () {
-  "use strict";
+  "use strict"; 
 
-  var CLE_PANIER = "panier";
-  var CATALOGUE = typeof formations !== "undefined" ? formations : []; // nom du tableau dans data.js
+  var CLE_PANIER = "formadev-panier"; // liste d'identifiants de formations
+  // Nom du tableau dans data.js : on essaie les noms courants, adapte si besoin.
+  var CATALOGUE =
+    typeof formations !== "undefined" ? formations :
+    typeof FORMATIONS !== "undefined" ? FORMATIONS :
+    typeof catalogue !== "undefined" ? catalogue :
+    typeof COURSES !== "undefined" ? COURSES : [];
 
   var euro = new Intl.NumberFormat("fr-FR", { style: "currency", currency: "EUR", maximumFractionDigits: 0 });
 
